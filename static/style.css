@@ -1,0 +1,60 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5eee6;
+    margin: 0;
+    padding: 30px;
+    text-align: center;
+}
+
+h1 {
+    color: #5c3020;
+    font-size: 36px;
+}
+
+p {
+    color: #6b4b3e;
+}
+
+#coffee-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.coffee-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.coffee-card h2 {
+    color: #633b2b;
+}
+
+button {
+    background: #75452e;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #4b2b1c;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.leader {
+    border: 3px solid #d6a62e;
+    background: #fff8df;
+}
